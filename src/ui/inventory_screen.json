@@ -1,0 +1,26 @@
+{
+  "namespace": "inventory",
+
+  "sort_button@common_buttons.light_text_button": {
+    "$pressed_button_name": "button.sort_inventory",
+    "$button_text": "整理",
+    "size":,
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "offset": [-6, 6]
+  },
+
+  "survival_inventory_panel_top_half": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "sort_button_instance@inventory.sort_button": {}
+          }
+        ]
+      }
+    ]
+  }
+}
