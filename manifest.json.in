@@ -1,9 +1,9 @@
 {
   "type": "preload-native",
-  "name": "@MOD_NAME@",
-  "author": "@MOD_AUTHOR@",
-  "version": "@MOD_VERSION@",
-  "entry": "lib@MOD_LIBRARY_NAME@.so",
-  "icon": "@MOD_ICON@",
-  "minecraft_versions": @MOD_MINECRAFT_VERSIONS@
+  "name": "整理物品",
+  "author": "tty",
+  "version": "1.26.60",
+  "entry": "inventory_profile.so",
+  "icon": "no",
+  "minecraft_versions": 0.1.0
 }
